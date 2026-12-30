@@ -1,0 +1,6 @@
+test:
+  adapter: postgresql
+  encoding: unicode
+  url: <%= ENV['DATABASE_URL'] %>
+  database: <%= ENV.fetch('DATABASE_NAME', 'erasure_engine_test') %>
+  host: <%= ENV.fetch('DATABASE_HOST', '/var/run/postgresql') %>

@@ -1,0 +1,4 @@
+/spec/dummy/tmp/
+/tmp/
+/pkg/
+*.gem
