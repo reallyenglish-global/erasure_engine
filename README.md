@@ -103,3 +103,7 @@ Requires Rails 8.1, PostgreSQL, and an `ApplicationRecord`.
 bundle exec rspec     # needs a local PostgreSQL, creates erasure_engine_test
 bundle exec rubocop
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).

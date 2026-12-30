@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Licensed under the MIT License.
+
 ## 0.1.0
 
 First version. Works inside one application; nothing here talks to another.
